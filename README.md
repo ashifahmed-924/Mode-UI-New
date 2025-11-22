@@ -1,16 +1,24 @@
-# React + Vite
+# ModeUI – Landing Page (Desktop Version)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a desktop-only implementation of the Mode UI landing page, built using:
 
-Currently, two official plugins are available:
+- React (Vite)
+- Tailwind CSS
+- React Icons
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔥 Current Progress
+- Completed full desktop UI (Navbar, Hero, Features, Stats, Testimonial, CTA, Footer)
+- All components are created and working
+- All assets integrated (logos, icons, images)
 
-## React Compiler
+## 📌 Next Steps (Planned for Tomorrow)
+- Make the entire design responsive
+- Move colors, fonts, and reusable styles into `tailwind.config.js`
+- Optimize layout for mobile/tablet
+- Code cleanup and improvements
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Install dependencies:
+```bash
+npm install
