@@ -11,9 +11,20 @@ import Behance from "../assets/behance.png";
 
 export default function LogoCloud() {
   return (
-    <section className="w-full flex justify-center -py-8 bg-white">
-      <div className="max-w-6xl w-full flex items-center justify-between gap-10 px-6">
-        
+    // Full-width section with centered content
+    <section className="w-full flex justify-center py-8 bg-white">
+      {/* Max width container */}
+      <div
+        className="
+          max-w-6xl w-full px-6
+          grid
+          grid-cols-4        /* MOBILE: 4 logos per row → 2 rows of 4 */
+          md:grid-cols-5     /* TABLET: 5 logos first row, 3 second */
+          lg:grid-cols-8     /* DESKTOP: all 8 logos in one row */
+          gap-x-8 gap-y-6
+          place-items-center /* center each logo in its grid cell */
+        "
+      >
         <img src={NuxtLogo} alt="Nuxt" className="h-8 w-auto" />
         <img src={Miro} alt="Miro" className="h-8 w-auto" />
         <img src={Lottie} alt="LottieFiles" className="h-8 w-auto" />
@@ -22,7 +33,6 @@ export default function LogoCloud() {
         <img src={Kinsta} alt="Kinsta" className="h-8 w-auto" />
         <img src={AngelList} alt="AngelList" className="h-8 w-auto" />
         <img src={Behance} alt="Behance" className="h-8 w-auto" />
-
       </div>
     </section>
   );

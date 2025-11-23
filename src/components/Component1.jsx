@@ -2,8 +2,8 @@ import React from "react";
 
 export default function Component1() {
   return (
-    <section className="w-full bg-white py-8 px-16 flex justify-center">
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-6xl text-center w-full">
+    <section className="w-full bg-white py-8 px-4 md:px-8 lg:px-16 flex justify-center">
+      <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-4 gap-12 max-w-6xl text-center w-full">
 
         {/* 1st Item */}
         <div className="flex flex-col items-center">

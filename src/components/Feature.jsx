@@ -5,14 +5,12 @@ import KeyIcon from "../assets/key.png";
 import Lock from "../assets/lock.png";
 import ArrowRight from "../assets/arrow-right1.png";
 
-
-
 export default function Feature() {
   return (
     <section className="w-full bg-white py-20 flex flex-col items-center px-6">
 
       {/* Heading */}
-      <h2 className="text-4xl md:text-3 xl font-medium font-manrope text-center text-black leading-tight">
+      <h2 className="text-4xl md:text-3xl font-medium font-manrope text-center text-black leading-tight">
         Elevating Card Programs with  
         <br />
         Cutting-Edge Technology
@@ -26,20 +24,19 @@ export default function Feature() {
 
       {/* Button */}
       <button className="mt-6 inline-flex items-center gap-2 text-[#6A1D9A] font-semibold text-base">
-  <span className="relative -top-[2px]">
-    Compare all Pro features
-  </span>
+        <span className="relative -top-[2px]">
+          Compare all Pro features
+        </span>
 
-  <img
-    src={ArrowRight}
-    alt="arrow"
-    className="w-5 h-5 align-middle"
-  />
-</button>
-
+        <img
+          src={ArrowRight}
+          alt="arrow"
+          className="w-5 h-5 align-middle"
+        />
+      </button>
 
       {/* 3 Feature Cards */}
-      <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-14 w-full max-w-5xl text-center">
+      <div className="mt-20 grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-14 w-full max-w-5xl text-center">
 
         {/* Feature 1 */}
         <div className="flex flex-col items-center gap-4">

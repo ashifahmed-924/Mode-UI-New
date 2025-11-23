@@ -3,7 +3,7 @@ import Badge from "../elements/ui/Badge";
 
 export default function AnnouncementBar() {
   return (
-    <div className="w-full bg-white border-b border-Lightgray">
+    <div className="w-full bg-white border-b border-borderb">
       <div className="
         max-w-full sm:max-w-3xl md:max-w-5xl lg:max-w-6xl
         mx-auto

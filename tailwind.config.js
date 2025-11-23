@@ -19,6 +19,8 @@ export default {
         Lightgray : '#F1F1F2',
         Darkgray : '#363C46',
         Bordergray : '#E6E7E9',
+        Lightgray2 : '#5A6475',
+        borderb : '#E6E7E9'
         
       },
 
