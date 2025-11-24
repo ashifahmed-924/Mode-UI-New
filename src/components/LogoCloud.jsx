@@ -1,5 +1,3 @@
-import React from "react";
-
 import NuxtLogo from "../assets/nuxtlogo.png";
 import Miro from "../assets/miro.png";
 import Lottie from "../assets/lottie.png";
@@ -9,30 +7,33 @@ import Kinsta from "../assets/kinsta.png";
 import AngelList from "../assets/angelist.png";
 import Behance from "../assets/behance.png";
 
+const logos = [
+  { src: NuxtLogo, alt: "Nuxt" },
+  { src: Miro, alt: "Miro" },
+  { src: Lottie, alt: "LottieFiles" },
+  { src: Vise, alt: "Wise" },
+  { src: Dribbble, alt: "Dribbble" },
+  { src: Kinsta, alt: "Kinsta" },
+  { src: AngelList, alt: "AngelList" },
+  { src: Behance, alt: "Behance" },
+];
+
 export default function LogoCloud() {
   return (
-    // Full-width section with centered content
-    <section className="w-full flex justify-center py-8 bg-white">
-      {/* Max width container */}
-      <div
-        className="
-          max-w-6xl w-full px-6
-          grid
-          grid-cols-4        /* MOBILE: 4 logos per row → 2 rows of 4 */
-          md:grid-cols-5     /* TABLET: 5 logos first row, 3 second */
-          lg:grid-cols-8     /* DESKTOP: all 8 logos in one row */
-          gap-x-8 gap-y-6
-          place-items-center /* center each logo in its grid cell */
-        "
-      >
-        <img src={NuxtLogo} alt="Nuxt" className="h-8 w-auto" />
-        <img src={Miro} alt="Miro" className="h-8 w-auto" />
-        <img src={Lottie} alt="LottieFiles" className="h-8 w-auto" />
-        <img src={Vise} alt="Wise" className="h-8 w-auto" />
-        <img src={Dribbble} alt="Dribbble" className="h-8 w-auto" />
-        <img src={Kinsta} alt="Kinsta" className="h-8 w-auto" />
-        <img src={AngelList} alt="AngelList" className="h-8 w-auto" />
-        <img src={Behance} alt="Behance" className="h-8 w-auto" />
+    <section className="w-full flex flex-col justify-center items-center gap-2 bg-white pt-8 pb-16 px-4 md:pt-8 md:pb-5 md:px-8 lg:pt-5 lg:pb-10 lg:px-20">
+      <div className="max-w-6xl w-full flex flex-wrap justify-center items-center gap-x-8 gap-y-6">
+        {logos.map((logo, index) => (
+          <div
+            key={index}
+            className="flex items-center justify-center w-[calc((100%-96px)/4)] md:w-[calc((100%-128px)/5)] lg:w-[calc((100%-224px)/8)]"
+          >
+            <img
+              src={logo.src}
+              alt={logo.alt}
+              className="h-6 w-auto md:h-8 shrink"
+            />
+          </div>
+        ))}
       </div>
     </section>
   );
