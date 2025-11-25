@@ -1,9 +1,12 @@
 import LandingPage from "./pages/LandingPage";
+import { OrientationProvider } from "./contexts/OrientationContext";
 
 export default function App() {
   return (
-    <div className="w-full">
-      <LandingPage />
-    </div>
+    <OrientationProvider>
+      <div className="w-full">
+        <LandingPage />
+      </div>
+    </OrientationProvider>
   );
 }

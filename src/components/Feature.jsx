@@ -41,7 +41,7 @@ export default function Feature() {
       </h2>
 
       <p className="text-lightgray2 text-center max-w-2xl mt-4">
-        <span className="block md:hidden text-body-sm font-normal">
+        <span className="block md:hidden text-body-sm font-Regular">
           consectetur adipiscing elit, sed do eiusmod <br />
           tempor incididunt ut labore et dolore magna <br />
           aliqua.
@@ -57,14 +57,17 @@ export default function Feature() {
         <img src={ArrowRight} alt="arrow" className="w-5 h-5 align-middle" />
       </button>
 
-      <div className="mt-20 grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-14 w-full max-w-5xl text-center">
+      <div className="mt-20 grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3 gap-14 w-full max-w-5xl">
         {features.map((feature, index) => (
-          <div key={index} className={`flex flex-col items-center ${index === 0 ? 'gap-8' : 'gap-4'}`}>
+          <div
+            key={index}
+            className="flex flex-col items-center gap-6 text-center max-w-xs mx-auto"
+          >
             <div className="w-16 h-16 rounded-full bg-bg-purple-light flex items-center justify-center">
               <img src={feature.icon} alt={feature.iconAlt} className="w-7 h-7" />
             </div>
             <h3 className="text-lg font-semibold text-black">{feature.title}</h3>
-            <p className="text-text-tertiary text-sm leading-relaxed max-w-xs">
+            <p className="text-text-tertiary text-sm leading-relaxed">
               {feature.description}
             </p>
           </div>

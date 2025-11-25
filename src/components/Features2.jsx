@@ -1,7 +1,9 @@
-import SpendingFrame from "../assets/spendingframe.png";
 import Star from "../assets/star.png";
 import Display from "../assets/display.png";
 import ArrowRight from "../assets/arrow-right1.png";
+import { FaArrowRight } from "react-icons/fa6";
+import { CiCreditCard1 } from "react-icons/ci";
+import { IoExpand } from "react-icons/io5";
 
 export default function Features2() {
   return (
@@ -46,16 +48,63 @@ export default function Features2() {
         </div>
 
         <div className="bg-bg-purple-lighter rounded-2xl p-6 sm:p-8 lg:p-10 flex items-center justify-center relative">
-          <img
-            src={Star}
-            alt="sparkle"
-            className="absolute top-4 left-4 sm:top-6 sm:left-6 md:top-8 md:left-10 lg:top-10 lg:left-16 w-8 h-8 md:w-10 md:h-10"
-          />
-          <img
-            src={SpendingFrame}
-            alt="spending widget"
-            className="w-[90%] sm:w-[85%] lg:w-[70%]"
-          />
+          
+          <div className="bg-white p-4 rounded-xl border border-gray-300 text-left w-[270px] h-[180px] mx-auto">
+            {/* Title */}
+            <div className="flex items-center justify-between mb-2">
+            <div className="flex items-center gap-2">
+            <img
+              src={Star}
+              alt="star"
+              className="w-8 h-9 -ml-9 -mt-6" />
+            <h4 className="text-[17px] -ml-1 font-semibold">Spending</h4>
+            </div>
+
+
+              <IoExpand className="text-gray-400 w-4 h-4 cursor-pointer" />
+            </div>
+
+            {/* Card Text */}
+            <div className="flex items-center gap-1 text-gray-500 text-[11px] mb-2 font-medium">
+              <CiCreditCard1 className="text-[14px] text-secondary" />
+              <p>9369 visa card</p>
+            </div>
+
+            {/* Amount */}
+            <p className="text-[18px] font-semibold mb-2 flex items-end">
+              127.14
+              <span className="text-[9px] text-black font-medium ml-1 mb-[3px]">
+                USD
+              </span>
+            </p>
+
+            {/* Timestamp */}
+            <p className="font-medium text-[9px] text-secondary mb-2 whitespace-nowrap">
+              <span className="mr-1">vs Last week</span>
+              <span>Last Purchased (Feb 24 19:59 UTC-5)</span>
+            </p>
+
+            {/* Progress Bar */}
+            <div>
+              <div className="flex justify-between text-[9px] text-gray-500 mb-1 font-base">
+                <span>400 USD</span>
+                <span>1000 USD</span>
+                <span>5000 USD</span>
+              </div>
+
+              <div className="relative w-full h-1.5 bg-gray-200 rounded-full">
+                {/* Filled */}
+                <div
+                  className="absolute top-0 left-0 h-1.5 bg-primary rounded-full"
+                  style={{ width: "50%" }}
+                ></div>
+
+                {/* Divider lines */}
+                <div className="absolute top-0 left-1/3 h-1.5 border border-white"></div>
+                <div className="absolute top-0 left-2/3 h-1.5 border border-white"></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

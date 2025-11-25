@@ -99,10 +99,17 @@ export default {
       screens: {
         xs: "475px",
         sm: "640px",
-        md: "768px",
-        lg: "1024px",
+        // Adjusted breakpoints for better rotation handling:
+        // - Mobile landscape (667px+) should show tablet view → md: at 667px
+        // - Tablet landscape (1024px+) should show desktop view → lg: at 1024px
+        // This ensures: mobile portrait → rotate → tablet view, tablet portrait → rotate → desktop view
+        md: "667px", // Mobile landscape triggers tablet view
+        lg: "1024px", // Tablet landscape triggers desktop view
         xl: "1280px",
         "2xl": "1536px",
+        // Orientation-specific breakpoints for fine-tuned control
+        'landscape': {'raw': '(orientation: landscape)'},
+        'portrait': {'raw': '(orientation: portrait)'},
       },
 
       container: {
