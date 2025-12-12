@@ -67,7 +67,7 @@ export default function Feature() {
       <div
         className="
           mt-20 w-full max-w-5xl
-          grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3
+          grid grid-cols-1 md:grid-cols-1 lg:grid-cols-3
           gap-y-14
           gap-x-14 md:gap-x-6 lg:gap-x-14
           place-items-center

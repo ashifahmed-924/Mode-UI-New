@@ -38,16 +38,16 @@ export default function Features2() {
         <img src={ArrowRight} alt="arrow" className="w-5 h-5 align-middle" />
       </button>
 
-      <div className="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-6xl">
-        <div className="bg-bg-purple-lighter rounded-2xl p-6 sm:p-8 lg:p-10 flex items-center justify-center relative">
+      <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-10 max-w-6xl w-full">
+        <div className="bg-bg-purple-lighter rounded-2xl p-6 sm:p-8 md:p-8 lg:p-10 flex items-center justify-center relative w-full h-full min-h-[300px] md:min-h-[350px] lg:min-h-[400px]">
           <img
             src={Display}
             alt="phone display"
-            className="w-[90%] sm:w-[85%] lg:w-[70%]"
+            className="w-[90%] sm:w-[85%] md:w-[80%] lg:w-[70%]"
           />
         </div>
 
-        <div className="bg-bg-purple-lighter rounded-2xl p-6 sm:p-8 lg:p-10 flex items-center justify-center relative">
+        <div className="bg-bg-purple-lighter rounded-2xl p-6 sm:p-8 md:p-8 lg:p-10 flex items-center justify-center relative w-full h-full min-h-[300px] md:min-h-[350px] lg:min-h-[400px]">
           
           <div className="bg-white p-4 rounded-xl border border-gray-300 text-left w-[270px] h-[180px] mx-auto">
             {/* Title */}
